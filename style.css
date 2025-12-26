@@ -1,0 +1,52 @@
+/*
+Theme Name: Flavor
+Theme URI: tusitio.com
+Author: Tu Nombre
+Author URI: https://tusitio.com
+Description: Un tema de WordPress multipurpose theme.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: www.gnu.org
+Tags: e-commerce, woocommerce, responsive, customizer, skincare
+Text Domain: flavor
+*/
+
+:root {
+    --font-family-base: 'Inter', sans-serif;
+    --color-primary: #FF6F61;
+    --color-secondary: #4A90E2;
+    --color-background: #FFFFFF;
+    --color-background-70: #ffffff70;
+    --color-text: #333333;
+    --color-text-light: #c9c9c9;
+    --color-accent: #F5A623;
+    --shadow-color: rgb(15 23 42 / 0.05);
+    --shadow: 0 20px 25px -5px var(--shadow-color), 0 8px 10px -6px var(--shadow-color);
+
+    --step-0: clamp(1.75rem, 8cqi, 3.25rem);
+    --step-4: clamp(1.75rem, 2.5vw + 1rem, 3.25rem);
+    --step-5: clamp(2rem, 3vw + 1rem, 4rem);
+    
+
+    --spacing-unit: 16px;
+
+    --mxw-content: 1300px;
+    --mxw-content-full: 100%;
+    
+    --bg-opacity: 1;
+    --border-opacity: 1;
+
+    --flavor-gradient-stops: #f8fafc , #fff , #eef2ff;
+
+    --f-border: 0 0% 89.8%;
+    --f-ring: 0 0% 3.9%;
+
+    --translate-x: 0;
+    --translate-y: 0;
+    --rotate: 0;
+    --skew-x: 0;
+    --skew-y: 0;
+    --scale-x: 1;
+    --scale-y: 1;
+}
+

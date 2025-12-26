@@ -1,0 +1,122 @@
+/************************************
+ * SINGLE
+ ************************************/
+ .article-info{    
+    display: flex;
+    flex-wrap: wrap;
+    margin: 2rem;
+ }
+ .article-info > div{
+    margin: 1rem auto;
+ }
+ .author-article{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+ }
+.author-article img{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+}
+
+/* Thumbnail */
+.post-featured-image{}
+
+/* Content */
+.entry-content{
+    padding: 25px calc(var(--spacing-unit) * 2);
+}
+
+/* Social section */
+.post-social-btns{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 30px auto;
+}
+
+.share{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.entry-content .post-social-btns .share span{
+    font-weight: 500;
+}
+
+/* Author Card */
+.author-card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: #f7f7f7;
+  background-image: linear-gradient(to bottom right, #f8fafc , #eef2ff);
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+}
+
+.author-card-avatar img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+}
+
+.author-card-info {
+  flex: 1;
+}
+
+.author-card-name {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.author-card-desc {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+@media screen and (min-width:768px) {
+    .article-info{
+        align-items: center;
+        gap: 3rem;
+        margin: 2rem auto;
+    }
+    .article-info > div{
+        margin: 0;
+    }
+
+    .entry-content{
+        display: flex;
+    }
+    .entry-content .post-social-btns{
+        width: fit-content;
+        margin: 0 5% auto auto;
+        position: sticky;
+        top: 120px;
+        display: grid;
+    }
+    .entry-content .post-social-btns .share span{
+        display: none;
+    }
+    .entry-content .post-social-btns > div {
+        flex-direction: column;
+    } 
+
+    .entry-content .content{
+        width: 90%;
+    }
+
+    /* Author Card */
+    .author-card{
+        flex-direction: row;
+        text-align: left;
+    }
+}

@@ -1,0 +1,23 @@
+/********************************
+ * HERO GLOBAL
+ ********************************/
+/* define a container */
+.hero { 
+    container-type: inline-size;
+    background: linear-gradient(to bottom right, var(--flavor-gradient-stops)); 
+}
+.hero .block-content{
+    margin: auto;
+}
+.hero h1 {
+  font-size: var(--step-0); /* scales with container inline size */
+  margin: auto 2rem;
+}
+
+@media screen and (min-width: 768px) {
+    .hero h1{        
+        max-width: 20ch; /* ~20 characters per line */
+        overflow-wrap: anywhere;
+        margin: auto 0;
+    }
+}

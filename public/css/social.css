@@ -1,0 +1,30 @@
+.author-social-icons {
+  display: flex;
+  gap: 12px;
+  /* margin-top: 12px; */
+}
+
+.author-social-icons a {
+  display: inline-flex;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #eee;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s ease;
+}
+
+.author-social-icons a svg {
+  width: 20px;
+  height: 20px;
+  fill: #555;
+}
+
+.author-social-icons a:hover {
+  background: #111;
+}
+
+.author-social-icons a:hover svg {
+  fill: #fff;
+}
